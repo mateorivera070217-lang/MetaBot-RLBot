@@ -1,7 +1,7 @@
 # MetaBot777 🏆⚽
 
 <p align="center">
-  <img src="logo.png" width="200" alt="MetaBot Logo">
+  <img src="metabot.png" alt="MetaBot Logo">
 </p>
 
 **The most aggressive Rocket League bot built with Meta AI 🍼🔥**
