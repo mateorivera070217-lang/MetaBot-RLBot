@@ -27,7 +27,7 @@ Uses infinite boost, auto-aligns, and already scores goals on its own.
 **MateoAlessandro** with help from **Meta AI**
 
 ### 📝 Fun Fact
-This bot was coded in baby mode and already wins matches 😂
+This is the first bot ever made with AI!
 
 ### 🏷️ Tags
 `rocket-league` `rlbot` `python` `bot` `meta-ai` `goal-scorer`
